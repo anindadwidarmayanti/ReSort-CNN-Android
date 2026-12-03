@@ -33,3 +33,9 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Dataset (terlalu besar, cukup tautan di README)
+dataset_raw/
+dataset_split/
+*.zip
+*.rar
