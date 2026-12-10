@@ -1,0 +1,6 @@
+cardboard
+food_organics
+glass
+metal
+paper
+plastic
